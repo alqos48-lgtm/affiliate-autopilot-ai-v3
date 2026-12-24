@@ -1,0 +1,15 @@
+{
+  "name": "Affiliate Autopilot AI V3",
+  "short_name": "Affiliate V3",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f7f4",
+  "theme_color": "#075e45",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
